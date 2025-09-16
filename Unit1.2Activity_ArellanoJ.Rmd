@@ -1,0 +1,4 @@
+# Title: **"My First Markdown File"**
+### Author: "Junel Arellano"
+### Date: *"2025-09-16"*
+### GitHub Accnt: *https://github.com/Junel-A/Intro-to-GitHub*
